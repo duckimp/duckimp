@@ -61,7 +61,7 @@
 | **[SI-AZIZ](https://github.com/duckimp/SI-AZIZ)** | Presensi QR-Code dan sistem manajemen sekolah | <img src="https://skillicons.dev/icons?i=nextjs,supabase,tailwind" height="28" alt="Next.js, Supabase, Tailwind" /> |
 | **[SI-TATIB](https://github.com/duckimp/si-tatib)** | Manajemen Poin Tata Tertib Kedisiplinan Siswa | <img src="https://skillicons.dev/icons?i=php,laravel,mysql" height="28" alt="PHP, Laravel, MySQL" /> |
 | **[Z-EXAM](https://github.com/duckimp/z-exam)** | Computer Base Test Realtime dengan berbagai fitur | <img src="https://skillicons.dev/icons?i=php,laravel,react,inertia" height="28" alt="PHP, Laravel, React, Inertia" /> |
-| **[XAMIN](https://github.com/duckimp/xamin)** | Otomatisasi pembuatan Kartu Pelajar, Kartu Ujian, Kartu NISN | <img src="https://skillicons.dev/icons?i=html,css,js" height="28" alt="HTML, CSS, JS" /> |
+| **[SISTER](https://github.com/duckimp/Sister)** | Raport Digital sederhana untuk PRODISTIK | <img src="https://skillicons.dev/icons?i=html,css,js" height="28" alt="HTML, CSS, JS" /> |
 
 </div>
 
