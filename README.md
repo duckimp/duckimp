@@ -1,7 +1,7 @@
 <div align="center">
 
-# Halo, Bre! <img src="https://skillicons.dev/icons?i=github" height="28" alt="GitHub" />
-### Full-Stack Developer & Education System Builder from Indonesia <img src="https://cdn.jsdelivr.net/gh/hjnilsson/country-flags/svg/id.svg" height="20" alt="Indonesia" />
+# duckimp
+### Full-Stack Developer & Education System Builder · Indonesia
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=4,11,15&height=120&section=header&text=Welcome%20To%20My%20Digital%20Space&fontSize=22&fontColor=ff9e00&animation=fadeIn" width="100%"/>
 
@@ -9,14 +9,36 @@
 
 ---
 
-### <img src="https://img.shields.io/badge/About-Me-4B5563?style=flat-square&logo=github&logoColor=white" height="24" alt="About" /> About Me
-* <img src="https://img.shields.io/badge/Student-Info%20Systems-3B82F6?style=flat-square&logo=graduation-cap&logoColor=white" height="20" alt="Student" /> Mahasiswa Sistem Informasi yang hobi merakit aplikasi web fungsional.
-* <img src="https://img.shields.io/badge/School%20Admin-Digital%20Solutions-10B981?style=flat-square&logo=school&logoColor=white" height="20" alt="School" /> Aktif mengembangkan solusi digital & otomatisasi untuk sistem administrasi sekolah.
-* <img src="https://img.shields.io/badge/Full--Stack-Laravel%20%7C%20Next.js%20%7C%20Supabase-F59E0B?style=flat-square&logo=bolt&logoColor=white" height="20" alt="Lightning" /> Fokus mendalami pengembangan *Full-Stack Web Application* (Laravel, PHP, Next.js, & Supabase).
+### <img src="https://img.shields.io/badge/Activity-Telemetry-4B5563?style=flat-square&logo=github&logoColor=white" height="24" alt="Activity" /> Activity Telemetry
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=duckimp&theme=tokyo-night&hide_border=true&bg_color=1a1b26&area=true&color=ff9e00&line=ff9e00&point=ffffff" width="100%" alt="Activity Graph" />
+</div>
 
 ---
 
-### <img src="https://img.shields.io/badge/Tech%20Stack-Arsenal-8B5CF6?style=flat-square&logo=rocket&logoColor=white" height="24" alt="Rocket" /> ARSENAL (TECH STACK)
+### <img src="https://img.shields.io/badge/About-Me-4B5563?style=flat-square&logo=github&logoColor=white" height="24" alt="About" /> About Me
+
+* <img src="https://img.shields.io/badge/Student-AMIK%20Taruna%20Probolinggo-3B82F6?style=flat-square&logo=graduation-cap&logoColor=white" height="20" alt="Student" /> Mahasiswa Sistem Informasi di AMIK Taruna Probolinggo.
+* <img src="https://img.shields.io/badge/Role-Admin%20Data%20Systems%20Operator-10B981?style=flat-square&logo=database&logoColor=white" height="20" alt="Role" /> Operator & Builder sistem administrasi sekolah otomatis.
+* <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20App-F59E0B?style=flat-square&logo=bolt&logoColor=white" height="20" alt="Focus" /> Fokus pengembangan Full-Stack Web Application (Laravel, PHP, Next.js, Supabase).
+
+---
+
+### <img src="https://img.shields.io/badge/Analytics-Metrics-8B5CF6?style=flat-square&logo=chart-bar&logoColor=white" height="24" alt="Analytics" /> Analytics & Metrics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=duckimp&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=ff9e00&text_color=c0caf5&icon_color=ff9e00" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=duckimp&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=ff9e00&text_color=c0caf5" width="48%" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=duckimp&theme=tokyonight&hide_border=true&background=1a1b26&stroke=ff9e00&ring=ff9e00&fire=ff9e00&currStreakLabel=ff9e00" width="100%" alt="Streak Stats" />
+</div>
+
+---
+
+### <img src="https://img.shields.io/badge/Tech%20Stack-Arsenal-8B5CF6?style=flat-square&logo=rocket&logoColor=white" height="24" alt="Tech Stack" /> ARSENAL (TECH STACK)
 
 <div align="center">
 
@@ -30,30 +52,17 @@
 
 ---
 
-### <img src="https://img.shields.io/badge/Projects-Featured-EC4899?style=flat-square&logo=tools&logoColor=white" height="24" alt="Tools" /> FEATURED PROJECTS
+### <img src="https://img.shields.io/badge/Projects-Featured-EC4899?style=flat-square&logo=tools&logoColor=white" height="24" alt="Projects" /> FEATURED PROJECTS
 
 <div align="center">
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[SI-AZIZ](https://github.com/duckimp/SI-AZIZ)** | Sistem Absensi & Manajemen Sekolah berbasis QR | <img src="https://skillicons.dev/icons?i=nextjs,supabase,tailwind" height="28" alt="Next.js, Supabase, Tailwind" /> |
-| **[SI-TATIB](https://github.com/duckimp/si-tatib)** | Aplikasi Pelacakan Tata Tertib & Poin Siswa | <img src="https://skillicons.dev/icons?i=php,laravel,mysql" height="28" alt="PHP, Laravel, MySQL" /> |
-| **[Z-EXAM](https://github.com/duckimp/z-exam)** | Platform Ujian Online / CBT Real-Time | <img src="https://skillicons.dev/icons?i=php,laravel" height="28" alt="PHP, Laravel" /> |
-| **[XAMIN](https://github.com/duckimp/xamin)** | Utilitas Pencetak Kartu Pelajar Otomatis | <img src="https://skillicons.dev/icons?i=html,css,js" height="28" alt="HTML, CSS, JS" /> |
+| **[SI-AZIZ](https://github.com/duckimp/SI-AZIZ)** | Presensi QR-Code dan sistem manajemen sekolah | <img src="https://skillicons.dev/icons?i=nextjs,supabase,tailwind" height="28" alt="Next.js, Supabase, Tailwind" /> |
+| **[SI-TATIB](https://github.com/duckimp/si-tatib)** | Manajemen Poin Tata Tertib Kedisiplinan Siswa | <img src="https://skillicons.dev/icons?i=php,laravel,mysql" height="28" alt="PHP, Laravel, MySQL" /> |
+| **[Z-EXAM](https://github.com/duckimp/z-exam)** | Computer Base Test Realtime dengan berbagai fitur | <img src="https://skillicons.dev/icons?i=php,laravel,react,inertia" height="28" alt="PHP, Laravel, React, Inertia" /> |
+| **[XAMIN](https://github.com/duckimp/xamin)** | Otomatisasi pembuatan Kartu Pelajar, Kartu Ujian, Kartu NISN | <img src="https://skillicons.dev/icons?i=html,css,js" height="28" alt="HTML, CSS, JS" /> |
 
-</div>
-
----
-
-### <img src="https://img.shields.io/badge/Stats-GitHub-6366F1?style=flat-square&logo=graphql&logoColor=white" height="24" alt="Stats" /> GITHUB STATS
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=duckimp&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=duckimp&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=duckimp&theme=tokyonight&hide_border=true&background=1a1b26" width="100%" />
 </div>
 
 ---
