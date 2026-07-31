@@ -28,11 +28,6 @@
 ### <img src="https://img.shields.io/badge/Analytics-Metrics-8B5CF6?style=flat-square" height="24" alt="Analytics" /> Analytics & Metrics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=duckimp&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=ff9e00&text_color=c0caf5&icon_color=ff9e00" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=duckimp&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=ff9e00&text_color=c0caf5" width="48%" alt="Top Languages" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com/?user=duckimp&theme=tokyonight&hide_border=true&background=1a1b26&stroke=ff9e00&ring=ff9e00&fire=ff9e00&currStreakLabel=ff9e00" width="100%" alt="Streak Stats" />
 </div>
 
